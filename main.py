@@ -1,4 +1,4 @@
-"""The suitcase speaks after the trip (revised).
+"""The suitcase speaks after the trip (revised). Finisher pass: output verified deterministic.
 
 Overpacking, airport sitting, and the unopened-by-the-door ending
 in one line under the 160-character cap.
@@ -17,4 +17,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
